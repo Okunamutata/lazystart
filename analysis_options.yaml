@@ -7,6 +7,7 @@ analyzer:
     - lib/**/**.g.dart
     - test/**/**.mocks.dart
     - tool/**.dart
+    - lib/objectbox.g.dart
 
 linter:
   rules:
