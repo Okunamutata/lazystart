@@ -1,0 +1,24 @@
+name: lazystart
+description: >
+  LazyFruit Flutter starter — custom service locator, sealed-class StateNotifier,
+  GoRouter with bottom navigation, Material 3 theme, and ObjectBox. No BLoC.
+version: 0.1.0+1
+environment:
+  mason: ">=0.1.0-dev.52 <0.1.0"
+
+vars:
+  name:
+    type: string
+    description: Project name in snake_case (e.g. my_app)
+    prompt: "Project name?"
+
+  org:
+    type: string
+    description: Reverse-domain org identifier (e.g. com.example)
+    prompt: "Org identifier?"
+
+  description:
+    type: string
+    description: A short description of the app.
+    prompt: "App description?"
+    default: "A new LazyFruit application."

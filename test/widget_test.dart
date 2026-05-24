@@ -1,0 +1,28 @@
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:lazystart/features/splash_screen/presentation/screens/splash_screen.dart' show SplashScreen;
+
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const SplashScreen());
+
+    // Verify that our counter starts at 0.
+    // expect(find.semantics.byLabel(SplashScreen.name), findsOneWidget);
+
+    // Tap the '+' icon and trigger a frame.
+    await tester.dragFrom(Offset(100, 100), Offset(-300, 0));
+
+    await tester.pump();
+
+    // Verify that our counter has incremented.
+    expect(find.byKey(ValueKey<String>('thumb_up')), findsOneWidget);
+  });
+}
